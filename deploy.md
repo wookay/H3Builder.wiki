@@ -1,5 +1,3 @@
 ```julia
-julia> using DocumenterTools
-
-julia> Travis.genkeys()
+travis setup releases
 ```
